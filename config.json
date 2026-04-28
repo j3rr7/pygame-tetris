@@ -1,0 +1,25 @@
+{
+  "screen": {
+    "width": 800,
+    "height": 700,
+    "cell_size": 30,
+    "fps": 60
+  },
+  "gameplay": {
+    "das_delay": 150,
+    "arr_interval": 33,
+    "lock_delay": 500,
+    "move_animation_duration": 80,
+    "gravity_speeds": [
+      800, 720, 630, 550, 470, 380, 300, 220, 150, 100, 80, 60, 50, 40, 30
+    ]
+  },
+  "effects": {
+    "shake_duration": 400,
+    "shake_intensity": 800,
+    "particle_count_per_cell": 8,
+    "particle_lifetime": 600,
+    "particle_gravity": 0.15,
+    "particle_speed": 3.0
+  }
+}
